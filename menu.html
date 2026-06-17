@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu – Italian Dishes &amp; Classics – Mama Rosa</title>
+  <meta name="description" content="Explore our wide selection of traditional Italian appetizers, stone-oven pizzas, fresh pasta dishes, and tasty steaks in the middle of Strøget.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="menu-page-body">
+
+  <!-- --- Sticky Header / Navigation --- -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-container" aria-label="Mama Rosa Home">
+        <img src="assets/logo.png" alt="Mama Rosa Logo" class="site-logo-img">
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li><a href="menu.html" class="nav-link active">Menu</a></li>
+          <li><a href="selskaber.html" class="nav-link">Private Events</a></li>
+          <li><a href="polterabend.html" class="nav-link">Bachelor Parties</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="kontakt.html" class="nav-link">Contact</a></li>
+          <li><a href="#" class="btn btn-nav trigger-booking">Book a Table</a></li>
+          <li><a href="https://www.google.com/maps/place/Mama+Rosa+Copenhagen/@55.6790756,12.5780398,17z/data=!3m1!4b1!4m6!3m5!1s0x465253510d6f072d:0xbde75eb596a4369a!8m2!3d55.6790756!4d12.5806147!16s%2Fg%2F1wfvl844?entry=ttu" target="_blank" class="nav-link">Find Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button for mobile -->
+      <button class="mobile-nav-toggle" aria-label="Open menu">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- Mobile Drawer --- -->
+  <div class="drawer-overlay"></div>
+  <div class="mobile-drawer" role="dialog" aria-label="Mobile menu">
+    <ul class="nav-menu">
+      <li><a href="menu.html" class="nav-link active">Menu</a></li>
+      <li><a href="selskaber.html" class="nav-link">Private Events</a></li>
+      <li><a href="polterabend.html" class="nav-link">Bachelor Parties</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="kontakt.html" class="nav-link">Contact</a></li>
+      <li><a href="#" class="btn btn-primary trigger-booking" style="width: 100%; text-align: center;">Book a Table</a></li>
+      <li><a href="https://www.google.com/maps/place/Mama+Rosa+Copenhagen/@55.6790756,12.5780398,17z/data=!3m1!4b1!4m6!3m5!1s0x465253510d6f072d:0xbde75eb596a4369a!8m2!3d55.6790756!4d12.5806147!16s%2Fg%2F1wfvl844?entry=ttu" target="_blank" class="nav-link">Find Us</a></li>
+    </ul>
+  </div>
+
+  <!-- --- Menu Page Header --- -->
+  <section class="page-video-header menu-header-padding">
+    <video class="hero-video-bg" autoplay loop muted playsinline>
+      <source src="assets/Webtop-Mamarosa_1_comp3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay" style="background: linear-gradient(to bottom, rgba(28, 22, 21, 0.6), rgba(28, 22, 21, 0.8));"></div>
+    <div class="container" style="position: relative; z-index: 3;">
+      <span class="section-subtitle">The Original Italian Cuisine</span>
+      <h1 style="color: var(--text-light); font-size: 3rem; margin-bottom: 10px;">Our Menu</h1>
+      <p style="max-width: 600px; margin: 0 auto; color: rgba(255, 255, 255, 0.85);">We always strive to guarantee a taste experience that sends you straight to Italy.</p>
+    </div>
+  </section>
+
+  <!-- --- Main Menu Content Section --- -->
+  <section class="section-padding" style="background-color: var(--bg-primary);">
+    <div class="container">
+
+      <!-- Interactive Search Box -->
+      <div class="menu-search-box">
+        <input type="text" class="menu-search-input" placeholder="Search dishes (e.g. Burrata, Pasta)..." aria-label="Search the menu">
+      </div>
+
+      <!-- Interactive Subnavigation Tabs -->
+      <div class="menu-nav-tabs">
+        <button class="menu-tab-btn active" data-filter="all">Show All</button>
+        <button class="menu-tab-btn" data-filter="appetizers">Appetizers</button>
+        <button class="menu-tab-btn" data-filter="moules">Moules Frites</button>
+        <button class="menu-tab-btn" data-filter="salads">Salads</button>
+        <button class="menu-tab-btn" data-filter="steaks">Steaks &amp; Meat</button>
+        <button class="menu-tab-btn" data-filter="fish">Fish &amp; Seafood</button>
+        <button class="menu-tab-btn" data-filter="risotto">Risotto</button>
+        <button class="menu-tab-btn" data-filter="burgers">Burgers</button>
+        <button class="menu-tab-btn" data-filter="pasta">Pasta</button>
+        <button class="menu-tab-btn" data-filter="pizza">Pizzas</button>
+        <button class="menu-tab-btn" data-filter="desserts">Desserts</button>
+      </div>
+
+      <!-- Menu Grid/List -->
+      <div class="menu-items-list">
+
+        <!-- CATEGORY: Appetizers -->
+        <div class="menu-category-block" data-category="appetizers">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Appetizers</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Carpaccio.webp" alt="Carpaccio">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Carpaccio</h4>
+                <span class="menu-item-price">149,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Thinly sliced beef tenderloin topped with Grana Padano D.O.P. parmesan cheese, fresh rucola, black pepper, and olive oil.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">POPULAR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Burrata.webp" alt="Burrata">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Burrata</h4>
+                <span class="menu-item-price">129,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Authentic Italian burrata served with heirloom cherry tomatoes, rucola salad, and cold-pressed olive oil.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">VEGETARIAN</span>
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Avocado Shrimp Cocktail.jpg" alt="Avocado Shrimp Cocktail">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Avocado Shrimp Cocktail</h4>
+                <span class="menu-item-price">119,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Royal Greenland shrimps, homemade cocktail dressing, fresh avocado, and crisp lettuce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Fritto Misto.jpg" alt="Fritto Misto">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Fritto Misto</h4>
+                <span class="menu-item-price">189,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Fried calamari, tiger prawns, cod fillet, and crispy shrimps served with aioli and lemon (Perfect for sharing).</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Moules Frites -->
+        <div class="menu-category-block" data-category="moules">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Moules Frites</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Moules Frites.jpg" alt="Moules Frites">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Moules Frites</h4>
+                <span class="menu-item-price">179,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Mussels steamed in white wine and cream with fresh herbs, lemon, and black pepper, served with french fries.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Salads -->
+        <div class="menu-category-block" data-category="salads">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Salads</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Mama’s Shrimp Salad.jpg" alt="Mama’s Shrimp Salad">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Mama’s Shrimp Salad</h4>
+                <span class="menu-item-price">159,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Mixed baby salad with Royal Greenland shrimps, egg, mayonnaise, avocado, radish, and rye bread topped with watercress.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">POPULAR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Salmon Salad.jpg" alt="Salmon Salad">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Salmon Salad</h4>
+                <span class="menu-item-price">169,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Grilled salmon fillet served on mixed greens with avocado, tomatoes, quinoa, and teriyaki sauce.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">HEALTHY</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Grilled Tuna Salad.jpg" alt="Grilled Tuna Salad">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Grilled Tuna Salad</h4>
+                <span class="menu-item-price">179,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Grilled fresh tuna, avocado, quinoa, mixed greens, cucumber, onion, fresh ginger, and grapefruit with a spicy Japanese dressing.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">CHEF RECOMMENDS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Steaks & Tenderloin -->
+        <div class="menu-category-block" data-category="steaks">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Steaks &amp; Tenderloin</h3>
+          </div>
+
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/New York Steak.jpg" alt="New York Steak (250g)">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">New York Steak (250g)</h4>
+                <span class="menu-item-price">289,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Grilled sirloin steak with garlic, rosemary, and onion. Served with potatoes, garnish, and sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Jack Daniel’s Whiskey Steak.jpeg" alt="Jack Daniel’s Whiskey Steak (250g)">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Jack Daniel’s Whiskey Steak (250g)</h4>
+                <span class="menu-item-price">299,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Grilled sirloin steak served with Jack Daniel’s whiskey sauce.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">POPULAR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Pepper Steak.jpeg" alt="Pepper Steak (250g)">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Pepper Steak (250g)</h4>
+                <span class="menu-item-price">299,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Grilled sirloin steak with Madagascar pepper sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Mørbrad Rødvin.jpeg" alt="Mørbrad Rødvin (220g)">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Mørbrad Rødvin (220g)</h4>
+                <span class="menu-item-price">319,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Tender and juicy beef tenderloin steak served with a rich red wine sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&auto=format&fit=crop&q=60" alt="Mørbrad Béarnaise (220g)">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Mørbrad Béarnaise (220g)</h4>
+                <span class="menu-item-price">319,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Tender and juicy beef tenderloin steak served with classic béarnaise sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Grill Mix.jpeg" alt="Grill Mix (min. 2 people)">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Grill Mix (min. 2 people)</h4>
+                <span class="menu-item-price">329,- <span style="font-size: 0.8rem; font-weight: normal;">per person</span></span>
+              </div>
+              <p class="menu-item-desc-dk">Grilled mix of 110g ribeye, 110g chicken, and 1 chorizo sausage served with béarnaise sauce.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Fish & Lobster -->
+        <div class="menu-category-block" data-category="fish">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Lobster &amp; Fish</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Half Seared Fresh Lobster.jpeg" alt="Half Seared Fresh Lobster">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Half Seared Fresh Lobster (min. 2 people)</h4>
+                <span class="menu-item-price">269,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Half fresh lobster served with seasonal salad and garlic mayonnaise.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=500&auto=format&fit=crop&q=60" alt="Grilled Red Tuna">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Grilled Red Tuna</h4>
+                <span class="menu-item-price">249,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Fresh grilled tuna steak with roasted pistachios and teriyaki sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Oven-baked Salmon.jpg" alt="Oven-baked Salmon">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Oven-baked Salmon</h4>
+                <span class="menu-item-price">219,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Oven-baked salmon fillet topped with seasonal vegetables and teriyaki sauce.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Risotto -->
+        <div class="menu-category-block" data-category="risotto">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Risotto</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Risotto Seafood with Saffron.jpg" alt="Risotto Seafood with Saffron">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Risotto Seafood with Saffron (min. 2 people)</h4>
+                <span class="menu-item-price">199,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Risotto with chanterelle mushrooms, tiger prawns, mussels, squid, and seafood mix in a creamy white sauce with garlic, onion, and saffron.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Risotto with Fresh Lobster.jpg" alt="Risotto with Fresh Lobster">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Risotto with Fresh Lobster (min. 2 people)</h4>
+                <span class="menu-item-price">279,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Risotto with half fresh lobster and saffron in a creamy hvidvins sauce.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Burgers -->
+        <div class="menu-category-block" data-category="burgers">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Burgers</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Mexican Chicken Burger.jpg" alt="Mexican Chicken Burger">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Mexican Chicken Burger</h4>
+                <span class="menu-item-price">169,-</span>
+              </div>
+              <p class="menu-item-desc-dk">200g barbecue marinated chicken breast, melted cheddar cheese, lettuce, salsa, guacamole, jalapeños, red onions, mayo, and french fries.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Big Mama’s Burger.jpg" alt="Big Mama’s Burger">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Big Mama’s Burger</h4>
+                <span class="menu-item-price">189,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Double grilled beef patty (2 x 200g), cheddar cheese, crispy bacon, lettuce, tomatoes, red onions, grilled jalapeños, mayo, and french fries.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Pasta -->
+        <div class="menu-category-block" data-category="pasta">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Pasta</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Half Seared Fresh Lobster Pasta.jpg" alt="Half Seared Fresh Lobster Pasta">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Half Seared Fresh Lobster Pasta (Signature, min. 2 people)</h4>
+                <span class="menu-item-price">259,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Half fresh lobster fettuccine with prawns, zucchini, cherry tomatoes, garlic, and a touch of chili, served in a creamy white wine tomato sauce.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Spaghetti Seafood.jpg" alt="Spaghetti Seafood">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Spaghetti Seafood (Chef Recommends, min. 2 people)</h4>
+                <span class="menu-item-price">219,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Linguine pasta with mussels, tiger prawns, squid, and seafood mix with garlic and a touch of chili in tomato sauce and white wine.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">CHEF RECOMMENDS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Ravioli Verdi.jpg" alt="Ravioli Verdi">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Ravioli Verdi</h4>
+                <span class="menu-item-price">169,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Fresh ravioli filled with ricotta cheese and spinach, tossed in butter with sage and San Marzano tomatoes.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">VEGETARIAN</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Pasta con Salmone.jpg" alt="Pasta con Salmone">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Pasta con Salmone</h4>
+                <span class="menu-item-price">179,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Linguine with salmon and cherry tomatoes in a creamy white wine sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Pasta con filetto di manzo.jpg" alt="Pasta con Filetto di Manzo">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Pasta con Filetto di Manzo</h4>
+                <span class="menu-item-price">199,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Penne pasta with beef tenderloin strips, chili, and mushrooms in a creamy tomato-cream sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Pasta con Gamberoni.jpg" alt="Pasta con Gamberoni">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Pasta con Gamberoni</h4>
+                <span class="menu-item-price">189,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Fettuccine with prawns, basil pesto, and sun-dried tomatoes in white wine tomato sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Tortellini con Tartufo.jpg" alt="Tortellini con Tartufo">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Tortellini con Tartufo</h4>
+                <span class="menu-item-price">189,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Filled pasta with meat and parmesan cheese in a rich, creamy truffle sauce.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Tris di Pasta.jpg" alt="Tris di Pasta">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Tris di Pasta (min. 2 people)</h4>
+                <span class="menu-item-price">229,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Three small pasta portions: classic lasagna, ravioli verde, and spaghetti al pomodoro e basilico.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">POPULAR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Pizza -->
+        <div class="menu-category-block" data-category="pizza">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Stone Oven Pizzas</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Pizza Seafood.jpeg" alt="Pizza Seafood">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Pizza Seafood</h4>
+                <span class="menu-item-price">189,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Mozzarella, tomato sauce, mixed seafood, cherry tomatoes, garlic, and fresh rucola.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">POPULAR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Parma.jpeg" alt="Parma">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Parma</h4>
+                <span class="menu-item-price">169,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Mozzarella, tomato sauce, Parma ham, parmesan, rucola, and sun-dried tomatoes.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Quattro Stagioni.jpeg" alt="Quattro Stagioni">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Quattro Stagioni</h4>
+                <span class="menu-item-price">159,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Mozzarella, tomato sauce, cooked ham (prosciutto cotto), fresh mushrooms, artichokes, and Kalamata olives.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop&q=60" alt="Quattro Formaggio">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Quattro Formaggio</h4>
+                <span class="menu-item-price">159,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Four different flavorful Italian cheeses, topped with fresh parmesan.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Pizza Burrata.jpeg" alt="Pizza Burrata">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Pizza Burrata</h4>
+                <span class="menu-item-price">169,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Fresh burrata, tomato sauce, grilled heirloom cherry tomatoes, rucola, basil pesto, and fresh basil.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">VEGETARIAN</span>
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Royal Bianca.jpeg" alt="Royal Bianca">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Royal Bianca</h4>
+                <span class="menu-item-price">159,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Mozzarella, bacon, thinly sliced potatoes, garlic, sea salt, and fresh rosemary.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY: Desserts -->
+        <div class="menu-category-block" data-category="desserts">
+          <div class="menu-category-title-container">
+            <h3 class="menu-category-title">Desserts</h3>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Tiramisu.jpeg" alt="Tiramisu">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Tiramisu</h4>
+                <span class="menu-item-price">89,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Traditional Italian dessert with mascarpone cheese, ladyfingers soaked in espresso, and a splash of Amaretto liqueur.</p>
+              <div class="menu-item-badges">
+                <span class="menu-item-badge">SIGNATURE</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/Gelato Misto.jpeg" alt="Gelato Misto">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">Gelato Misto</h4>
+                <span class="menu-item-price">79,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Three scoops of different premium Italian ice cream.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-card">
+            <div class="menu-item-img-container">
+              <img class="menu-img menu-item-img" src="assets/new york cheesecake.jpeg" alt="New York Cheesecake">
+            </div>
+            <div class="menu-item-details">
+              <div class="menu-item-header">
+                <h4 class="menu-item-name">New York Cheesecake</h4>
+                <span class="menu-item-price">89,-</span>
+              </div>
+              <p class="menu-item-desc-dk">Our classic, rich and creamy New York style cheesecake.</p>
+            </div>
+          </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Floating Back to Top --- -->
+  <button class="back-to-top" aria-label="Back to top">▲</button>
+
+  <!-- --- Booking Modal Popup --- -->
+  <div class="booking-modal" id="bookingModal" aria-hidden="true" role="dialog">
+    <div class="booking-modal-card">
+      <button class="booking-modal-close" aria-label="Close modal">×</button>
+      
+      <div class="booking-modal-body">
+        <div class="booking-modal-header">
+          <span class="section-subtitle">Mama Rosa Reservation</span>
+          <h2>Book a Table</h2>
+          <p>Fill in the form to make a reservation</p>
+        </div>
+        
+        <form id="bookingForm">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookFirstName">First Name</label>
+              <input type="text" id="bookFirstName" class="form-control" placeholder="First Name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookLastName">Last Name</label>
+              <input type="text" id="bookLastName" class="form-control" placeholder="Last Name" required>
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookPhone">Phone</label>
+              <input type="tel" id="bookPhone" class="form-control" placeholder="Phone Number" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookEmail">Email</label>
+              <input type="email" id="bookEmail" class="form-control" placeholder="Email Address" required>
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookDate">Date</label>
+              <input type="date" id="bookDate" class="form-control" placeholder="mm/dd/yyyy" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookTime">Time</label>
+              <input type="time" id="bookTime" class="form-control" min="12:00" max="23:00" required>
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookGuests">Guests</label>
+              <select id="bookGuests" class="form-control" required>
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8+ Guests (Contact us)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookOccasion">Occasion</label>
+              <select id="bookOccasion" class="form-control">
+                <option value="" selected>Select Occasion (Optional)</option>
+                <option value="Birthday">Birthday</option>
+                <option value="Anniversary">Anniversary</option>
+                <option value="Date Night">Date Night</option>
+                <option value="Business">Business</option>
+                <option value="Special Celebration">Special Celebration</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookSpecialRequests">Special Requests</label>
+            <textarea id="bookSpecialRequests" class="form-control" placeholder="Special Requests" rows="2"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Confirm Reservation</button>
+        </form>
+      </div>
+
+      <div class="booking-success-screen"></div>
+    </div>
+  </div>
+
+  <!-- --- Footer --- -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <a href="index.html" class="footer-logo-container" aria-label="Mama Rosa Home">
+            <img src="assets/logo.png" alt="Mama Rosa Logo" class="footer-logo-img">
+          </a>
+          <p>Strøget's oldest restaurant, serving authentic Italian culinary experiences in the heart of Copenhagen.</p>
+          <p><strong>Cvr:</strong> 21350370</p>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Contact &amp; Opening Hours</h4>
+          <p><strong>Address:</strong> Østergade 57, 1100 København K</p>
+          <p><strong>Tel:</strong> <a href="tel:+4574575757">+45 74 57 57 57</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@mamarosa.com">info@mamarosa.com</a></p>
+          <p style="margin-top: 15px;"><strong>Opening Hours:</strong><br>Every day: 12:00 - 24:00<br>(Kitchen closes at 23:00)</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Newsletter</h4>
+          <p>Subscribe to our newsletter to receive exclusive offers, news, and event invitations.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required aria-label="Email for newsletter">
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          &copy; 2026 Mama Rosa. All rights reserved.
+        </div>
+        <div class="footer-extra-links">
+          <a href="gallery.html">Gallery</a>
+          <a href="https://mamarosa.com/handelsbetingelser/" target="_blank">Terms &amp; Conditions</a>
+          <a href="http://www.findsmiley.dk/da-DK/Searching/DetailsView.htm?virk=110278067" target="_blank">Smiley Report</a>
+          <a href="https://mamarosa.com/blog/" target="_blank">Our Blog</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- JS Scripts --- -->
+  <script src="main.js"></script>
+</body>
+</html>
