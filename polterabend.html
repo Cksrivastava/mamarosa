@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bachelor &amp; Bachelorette Parties – Mama Rosa Copenhagen</title>
+  <meta name="description" content="Host an unforgettable bachelor or bachelorette party at Mama Rosa in the center of Copenhagen. We offer festive Italian dinner menus, cold drinks, and custom cakes.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Page specific adjustments */
+
+    .package-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      .package-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- --- Sticky Header / Navigation --- -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo-container" aria-label="Mama Rosa Home">
+        <img src="assets/logo.png" alt="Mama Rosa Logo" class="site-logo-img">
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <ul class="nav-menu">
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="selskaber.html" class="nav-link">Private Events</a></li>
+          <li><a href="polterabend.html" class="nav-link active">Bachelor Parties</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="kontakt.html" class="nav-link">Contact</a></li>
+          <li><a href="#" class="btn btn-nav trigger-booking">Book a Table</a></li>
+          <li><a href="https://www.google.com/maps/place/Mama+Rosa+Copenhagen/@55.6790756,12.5780398,17z/data=!3m1!4b1!4m6!3m5!1s0x465253510d6f072d:0xbde75eb596a4369a!8m2!3d55.6790756!4d12.5806147!16s%2Fg%2F1wfvl844?entry=ttu" target="_blank" class="nav-link">Find Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button for mobile -->
+      <button class="mobile-nav-toggle" aria-label="Open menu">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- Mobile Drawer --- -->
+  <div class="drawer-overlay"></div>
+  <div class="mobile-drawer" role="dialog" aria-label="Mobile menu">
+    <ul class="nav-menu">
+      <li><a href="menu.html" class="nav-link">Menu</a></li>
+      <li><a href="selskaber.html" class="nav-link">Private Events</a></li>
+      <li><a href="polterabend.html" class="nav-link active">Bachelor Parties</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="kontakt.html" class="nav-link">Contact</a></li>
+      <li><a href="#" class="btn btn-primary trigger-booking" style="width: 100%; text-align: center;">Book a Table</a></li>
+      <li><a href="https://www.google.com/maps/place/Mama+Rosa+Copenhagen/@55.6790756,12.5780398,17z/data=!3m1!4b1!4m6!3m5!1s0x465253510d6f072d:0xbde75eb596a4369a!8m2!3d55.6790756!4d12.5806147!16s%2Fg%2F1wfvl844?entry=ttu" target="_blank" class="nav-link">Find Us</a></li>
+    </ul>
+  </div>
+
+  <!-- --- Page Header --- -->
+  <section class="page-video-header polterabend-header">
+    <video class="hero-video-bg" autoplay loop muted playsinline>
+      <source src="assets/Webtop-Mamarosa_1_comp3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay" style="background: linear-gradient(to bottom, rgba(28, 22, 21, 0.6), rgba(28, 22, 21, 0.8));"></div>
+    <div class="container" style="position: relative; z-index: 3;">
+      <span class="section-subtitle">Create the Perfect Start to Your Night</span>
+      <h1 style="color: var(--text-light); font-size: 3rem; margin-bottom: 10px;">Bachelor &amp; Bachelorette Parties</h1>
+      <p style="max-width: 600px; margin: 0 auto; color: rgba(255, 255, 255, 0.85);">Great Italian food, chilled bubbles, and a fantastic atmosphere in the heart of Copenhagen.</p>
+    </div>
+  </section>
+
+  <!-- --- Intro Section --- -->
+  <section class="section-padding reveal-on-scroll" style="background-color: var(--bg-primary);">
+    <div class="container">
+      <div class="grid-2">
+        <div class="about-text-column">
+          <span class="section-subtitle">Unforgettable Setting</span>
+          <h2>Festive celebrations in the heart of Copenhagen</h2>
+          <p>Are you planning a bachelor or bachelorette party for your best friend? At Mama Rosa, we offer the perfect setting for a fun, atmospheric celebration before the night officially kicks off.</p>
+          <p>With our central location on Strøget, we are the ideal hub in Copenhagen, making it easy to continue your night in the city. We have extensive experience with group dining (typically 9 guests and above) and can host both small and large groups across our four floors.</p>
+          <p><strong>Surprise them with a custom cake:</strong> Make the celebration extra special! We offer to order or prepare a personalized cake for the bride or groom-to-be – just let us know your preferences in advance.</p>
+          <a href="kontakt.html" class="btn btn-primary" style="margin-top: 15px;">Book your party now</a>
+        </div>
+        <div class="about-media-column">
+          <img src="assets/Cava-Ladies-Cheers-2048x1365.jpg" alt="Toast with Cava for a party at Mama Rosa" class="event-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Package Options Section --- -->
+  <section class="section-padding reveal-on-scroll" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-gold); border-bottom: 1px solid var(--border-gold);">
+    <div class="container">
+      <div class="section-header-center text-center">
+        <span class="section-subtitle">Our Packages</span>
+        <h2>Bachelor/Bachelorette Party Packages</h2>
+        <p>We offer tailor-made food and drink packages suited perfectly for a festive evening.</p>
+      </div>
+
+      <div class="package-grid">
+        <!-- Package 1 -->
+        <div class="event-feature-box">
+          <span class="section-subtitle" style="font-size: 0.8rem;">Popular Choice</span>
+          <h3>Italian Classics Package</h3>
+          <p>Our popular package with delicious Italian sharing platters and great vibes.</p>
+          <ul class="event-feature-list">
+            <li>Welcoming glass of fresh house Cava</li>
+            <li>Sharing-friendly Fritto Misto for starters</li>
+            <li>Your choice of classic Italian pasta or stone-oven pizza for main course</li>
+            <li>1 beer, soft drink, or glass of wine during dinner</li>
+          </ul>
+          <div style="border-top: 1px solid var(--border-gold); padding-top: 15px; margin-top: 15px; display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--accent-gold);">Price: 349,- per guest</span>
+          </div>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="event-feature-box" style="border-color: var(--accent-gold-solid);">
+          <span class="section-subtitle" style="font-size: 0.8rem; color: var(--accent-gold);">The Ultimate Choice</span>
+          <h3>Premium Party Package</h3>
+          <p>For the group wanting first-class treatment with drinks, steaks, and sweet surprises.</p>
+          <ul class="event-feature-list">
+            <li>Luxury glass of Cava with Italian snack platter</li>
+            <li>Beef tenderloin Carpaccio with rucola and parmesan for starters</li>
+            <li>Jack Daniel's Whiskey Steak (250g) or Half Lobster Pasta for mains</li>
+            <li>Unlimited beer, soft drinks, and house wine during dinner (2 hours)</li>
+            <li>Homemade Tiramisu for dessert and a custom themed cake</li>
+          </ul>
+          <div style="border-top: 1px solid var(--border-gold); padding-top: 15px; margin-top: 15px; display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--accent-gold);">Price: 699,- per guest</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Quick Inquiry --- -->
+  <section class="section-padding reveal-on-scroll" style="background-color: var(--bg-primary);">
+    <div class="container text-center" style="max-width: 700px; margin: 0 auto;">
+      <span class="section-subtitle">Have Custom Wishes?</span>
+      <h2 style="color: var(--accent-brown);">Design Your Own Celebration</h2>
+      <p>We love adding extra magic to your evening. Would you like a private dining room, a cocktail masterclass, or a customized cake? We are here to help make it happen!</p>
+      <a href="kontakt.html" class="btn btn-secondary" style="margin-top: 15px;">Send us an inquiry</a>
+    </div>
+  </section>
+
+  <!-- --- Floating Back to Top --- -->
+  <button class="back-to-top" aria-label="Back to top">▲</button>
+
+  <!-- --- Booking Modal Popup --- -->
+  <div class="booking-modal" id="bookingModal" aria-hidden="true" role="dialog">
+    <div class="booking-modal-card">
+      <button class="booking-modal-close" aria-label="Close modal">×</button>
+      
+      <div class="booking-modal-body">
+        <div class="booking-modal-header">
+          <span class="section-subtitle">Mama Rosa Reservation</span>
+          <h2>Book a Table</h2>
+          <p>Fill in the form to make a reservation</p>
+        </div>
+        
+        <form id="bookingForm">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookFirstName">First Name</label>
+              <input type="text" id="bookFirstName" class="form-control" placeholder="First Name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookLastName">Last Name</label>
+              <input type="text" id="bookLastName" class="form-control" placeholder="Last Name" required>
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookPhone">Phone</label>
+              <input type="tel" id="bookPhone" class="form-control" placeholder="Phone Number" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookEmail">Email</label>
+              <input type="email" id="bookEmail" class="form-control" placeholder="Email Address" required>
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookDate">Date</label>
+              <input type="date" id="bookDate" class="form-control" placeholder="mm/dd/yyyy" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookTime">Time</label>
+              <input type="time" id="bookTime" class="form-control" min="12:00" max="23:00" required>
+            </div>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label class="form-label" for="bookGuests">Guests</label>
+              <select id="bookGuests" class="form-control" required>
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8+ Guests (Contact us)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookOccasion">Occasion</label>
+              <select id="bookOccasion" class="form-control">
+                <option value="" selected>Select Occasion (Optional)</option>
+                <option value="Birthday">Birthday</option>
+                <option value="Anniversary">Anniversary</option>
+                <option value="Date Night">Date Night</option>
+                <option value="Business">Business</option>
+                <option value="Special Celebration">Special Celebration</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bookSpecialRequests">Special Requests</label>
+            <textarea id="bookSpecialRequests" class="form-control" placeholder="Special Requests" rows="2"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Confirm Reservation</button>
+        </form>
+      </div>
+
+      <div class="booking-success-screen"></div>
+    </div>
+  </div>
+
+  <!-- --- Footer --- -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <a href="index.html" class="footer-logo-container" aria-label="Mama Rosa Home">
+            <img src="assets/logo.png" alt="Mama Rosa Logo" class="footer-logo-img">
+          </a>
+          <p>Strøget's oldest restaurant, serving authentic Italian culinary experiences in the heart of Copenhagen.</p>
+          <p><strong>Cvr:</strong> 21350370</p>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Contact &amp; Opening Hours</h4>
+          <p><strong>Address:</strong> Østergade 57, 1100 København K</p>
+          <p><strong>Tel:</strong> <a href="tel:+4574575757">+45 74 57 57 57</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@mamarosa.com">info@mamarosa.com</a></p>
+          <p style="margin-top: 15px;"><strong>Opening Hours:</strong><br>Every day: 12:00 - 24:00<br>(Kitchen closes at 23:00)</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Newsletter</h4>
+          <p>Subscribe to our newsletter to receive exclusive offers, news, and event invitations.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required aria-label="Email for newsletter">
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          &copy; 2026 Mama Rosa. All rights reserved.
+        </div>
+        <div class="footer-extra-links">
+          <a href="gallery.html">Gallery</a>
+          <a href="https://mamarosa.com/handelsbetingelser/" target="_blank">Terms &amp; Conditions</a>
+          <a href="http://www.findsmiley.dk/da-DK/Searching/DetailsView.htm?virk=110278067" target="_blank">Smiley Report</a>
+          <a href="https://mamarosa.com/blog/" target="_blank">Our Blog</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- JS Scripts --- -->
+  <script src="main.js"></script>
+</body>
+</html>
